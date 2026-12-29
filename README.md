@@ -1,12 +1,16 @@
 # Julián Alexander Juárez Alvarado — JAJA.DEV
 
-**AI-Native Software Architect & Systems Engineer · Cancún, Quintana Roo, México**
+**AI-Native Software Architect & Systems Engineer · Cancún, Quintana Roo, México · DACC · nivel E4**
 
 [Portafolio técnico](https://julianjuarezmx01.github.io/) · [Perfil de autor](https://julianjuarezmx01.github.io/yo/) · [LinkedIn](https://www.linkedin.com/in/julianjuarezalvarado/) · [Cuenta operativa](https://github.com/sistemascancunjefe-ai)
 
-## Tesis de ingeniería
+[Guía de lectura](https://julianjuarezmx01.github.io/llms.txt) · [CV](https://julianjuarezmx01.github.io/cv/)
 
-Diseño sistemas soberanos, aplicaciones offline-first y flujos de IA local con el objetivo de acercar el cómputo crítico al usuario: navegador, terminal o nodo local. Combino orquestación Python/TypeScript con núcleos Rust/WebAssembly y gobernanza mediante Architecture Decision Records (ADRs), pruebas y CI/CD.
+## Sistemas que siguen vivos
+
+Diseño sistemas para que una pérdida de señal no detenga la operación. En MueveCancún el navegador calcula rutas con datos ya guardados. En KynicOS el modelo puede ejecutarse en un nodo local. En Kalpixk una interfaz tipada separa el análisis de eventos del entorno que lo ejecuta.
+
+Mi método es **DACC, Desarrollo Agéntico de Ciclo Cerrado**. Decido qué problema resolver, archivo la evidencia, construyo la solución y cierro el ciclo con una prueba. El portafolio estático requiere **0 servidores propios**. Los servicios conectados de cada proyecto tienen requisitos distintos.
 
 - **Puente Python / TypeScript → Rust + WebAssembly (WASM):** orquestación de alto nivel respaldada por motores compilados allí donde aporta valor.
 - **Gobernanza por ADRs:** decisiones, consecuencias, límites y evidencia técnica versionada.
@@ -32,4 +36,4 @@ Diseño sistemas soberanos, aplicaciones offline-first y flujos de IA local con 
 
 Cada repositorio y ficha del portafolio documentan el estado real, decisiones y límites del proyecto. Las capacidades en evaluación no equivalen a despliegues productivos ni a métricas de rendimiento verificadas.
 
-> Rétame a no hacerlo.
+¿Qué parte de tu operación debe seguir funcionando sin red? [Hablemos de un piloto](https://www.linkedin.com/in/julianjuarezalvarado/).
